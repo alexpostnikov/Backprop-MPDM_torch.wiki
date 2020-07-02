@@ -6,3 +6,7 @@
 2 Social LSTM:  Trajectory Prediction in Crowded Spaces
 * code: https://github.com/quancore/social-lstm
 * article: https://cvgl.stanford.edu/papers/CVPR16_Social_LSTM.pdf
+
+3 Transformer Networks for Trajectory Forecasting
+* article https://arxiv.org/pdf/2003.08111.pdf
+* code https://github.com/FGiuliari/Trajectory-Transformer
