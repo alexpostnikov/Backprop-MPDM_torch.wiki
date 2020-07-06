@@ -11,3 +11,11 @@
 3 Transformer Networks for Trajectory Forecasting
 * article https://arxiv.org/pdf/2003.08111.pdf
 * code https://github.com/FGiuliari/Trajectory-Transformer
+
+4 Understanding variational lower. ELBO
+
+* article http://legacydirs.umiacs.umd.edu/~xyang35/files/understanding-variational-lower.pdf
+
+5 Understanding autoencoders(rus). VAE, CVAE, GAN
+
+* cite https://habr.com/ru/post/331382/
